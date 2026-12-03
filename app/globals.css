@@ -1,0 +1,127 @@
+@import "react-day-picker/style.css";
+
+@import "tailwindcss";
+
+@import "../externals/styles/_others.css";
+@import "../externals/styles/button.css";
+@import "../externals/styles/input.css";
+@import "../externals/styles/card.css";
+@import "../externals/styles/table.css";
+
+:root {
+  /**
+     *
+     *
+     *
+     * VARIABLE LAYOUT PADDING X
+     */
+  --px-desktop: 1rem;
+  --px-mobile: 1rem;
+
+  /**
+     *
+     *
+     *
+     * CUSTOM VAR
+     */
+  --h: 2.5rem;
+}
+
+@layer components {
+
+  .btn:not(.btn-non-gradient),
+  .effect-gradient {
+    @apply not-hover:bg-linear-to-tl from-[#0003] to-transparent;
+  }
+
+
+  /**
+   *
+   *
+   *
+   * HEADER ICON 
+   */
+  .header-icon-square,
+  .header-icon {
+    @apply flex items-center justify-center cursor-pointer;
+  }
+
+  .header-icon-square {
+    @apply w-(--h) aspect-square rounded-lg;
+    @apply hover:bg-primary/10 hover:text-primary;
+  }
+}
+
+@layer base {
+  * {
+    /* border-color: #e5e7eb; */
+    @apply border-slate-200;
+  }
+}
+
+@utility container {
+  margin-inline: auto;
+}
+
+@theme {
+  --container-8xl: 90rem;
+  --container-9xl: 105rem;
+  --container-10xl: 120rem;
+}
+
+@theme {
+  --color-primary: #2c595a;
+  /* --color-primary: #073a3b; */
+  --color-contras-primary: #fff;
+
+  --color-secondary: #fd6300;
+  /* --color-secondary: #ff4a00; */
+  --color-contras-secondary: #fff;
+
+  --color-hovered: #00a6f4;
+  --color-contras-hovered: #fcf9fa;
+
+  --color-accent: #2b7fff;
+  --color-contras-accent: #fff;
+  --color-muted: #e2e8f0;
+  --color-success: #0E9F6E;
+  --color-warning: #E3A008;
+  --color-danger: #fb2c36;
+}
+
+@theme {
+  --text-4xs: 0.5625rem;
+  --text-3xs: 0.625rem;
+  --text-2xs: 0.6875rem;
+
+  --text-xs--line-height: 1rem;
+  --text-sm--line-height: 1.125rem;
+  --text-base--line-height: 1.25rem;
+  --text-lg--line-height: 1.375rem;
+  --text-xl--line-height: 1.5rem;
+  --text-2xl--line-height: 1.75rem;
+  --text-3xl--line-height: 2.125rem;
+  --text-4xl--line-height: 2.5rem;
+  --text-5xl--line-height: 4rem;
+
+  --font-inter: var(--font-inter);
+  --font-roboto: var(--font-roboto);
+}
+
+@theme inline {
+  --animate-cell-ripple: cell-ripple var(--duration, 200ms) ease-out none 1 var(--delay, 0ms);
+
+  @keyframes cell-ripple {
+    0% {
+      opacity: 0.4;
+    }
+
+    50% {
+      opacity: 0.8;
+    }
+
+    100% {
+      opacity: 0.4;
+    }
+  }
+}

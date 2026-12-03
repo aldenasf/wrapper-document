@@ -1,0 +1,41 @@
+{
+  "name": "wrapper-document",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "bcryptjs": "^3.0.3",
+    "dayjs": "^1.11.23",
+    "dotenv": "^18.0.10",
+    "elysia": "^1.4.32",
+    "exceljs": "^4.4.0",
+    "knex": "^3.3.0",
+    "next": "16.5.0",
+    "nextjs-toploader": "^3.9.17",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-day-picker": "^10.0.2",
+    "react-dom": "19.3.1",
+    "react-image-crop": "^11.1.2",
+    "react-toastify": "^11.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "postcss": "^8.5.34",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
